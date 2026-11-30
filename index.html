@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080b16" />
+  <title>ASCII Art Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas
+    id="portrait"
+    aria-label="An animated portrait drawn with ASCII characters"
+  ></canvas>
+
+  <div id="welcome" hidden>
+    <div class="welcome-card">
+      <div class="brand">
+        <span class="brand-icon">A</span>
+        <span>ASCII ART STUDIO</span>
+      </div>
+
+      <div class="hero-content">
+        <span class="eyebrow">CREATIVITY IN CHARACTERS</span>
+
+        <h1>Turn Photos Into <span>Living Art.</span></h1>
+
+        <p>
+          Transform your favorite photographs into animated ASCII portraits.
+          Give ordinary images an extraordinary character.
+        </p>
+
+        <label class="button">
+          <span>Choose a Photo</span>
+          <span class="button-arrow">→</span>
+          <input id="picker" type="file" accept="image/*" hidden />
+        </label>
+
+        <div class="upload-hint">
+          <span class="upload-dot"></span>
+          Or drag and drop an image anywhere
+        </div>
+      </div>
+
+      <div class="welcome-footer">
+        <span>ASCII ART STUDIO</span>
+        <span>YOUR PHOTO STAYS PRIVATE</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" hidden></div>
+
+  <script src="portrait_to_ascii.js"></script>
+  <script src="my-portrait.js" onerror="this.remove()"></script>
+  <script src="ascii_animation.js"></script>
+</body>
+</html>
